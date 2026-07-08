@@ -10,17 +10,30 @@ I am a second-year Computer Science student focused on full-stack web developmen
 **Objective :**
 Seeking a software engineering internship where I can contribute to production-level codebases, collaborate with experienced engineering teams, and further refine my technical stack in a professional environment.
 
-
 ##  Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nagderishi@gmail.com)[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/rishi-nagde-a92800325/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/Ri8shi?t=Djunpf8mDLSJhnQtDPWtRw&s=09)  [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/ri8shi._/) 
 
+---
 
-# Experience
+##  Experience
 
-**AI Internship (6 weeks):** provided by AICTE, organized by Edunet Foundation and based on IBM Skillsbuild
-https://github.com/Ri8shi/AnalogyAI
+#### **AI Engineering Intern** | AICTE • Edunet Foundation • IBM SkillsBuild
+*May 2026 – June 2026*
 
-**MERN Stack (4 weeks):** provided by AICTE, organized by Webstack Academy ongoing
+* Developed **[AnalogyAI](https://github.com/Ri8shi/AnalogyAI)**, an AI-powered educational platform engineered to generate contextual analogies for complex concepts, improving user comprehension through intuitive real-world comparisons.
+* Integrated an interactive web interface using **Streamlit** and a **Python** backend to ensure seamless, real-time user interactions.
+* Implemented a session-based **client-side API authentication** mechanism, allowing users to securely input their own Gemini API keys for decentralized usage.
+* Engineered optimized prompt structures for the **Gemini API**, minimizing token consumption per request while maximizing the accuracy and contextual relevance of the generated output.
+<br>
+
+#### **Full-Stack Engineering Intern (MERN)** | AICTE • Webstack Academy
+*June 2026 – Present*
+
+* Architecting a full-stack **Food Ordering Platform** using the MERN stack (**MongoDB, Express.js, React, Node.js**) featuring a responsive UI and real-time order tracking capabilities.
+* Integrating AI-driven product recommendations into the backend via Vector Search in MongoDB Atlas to deliver personalized food suggestions based on user search history and preferences.
+* Implementing secure **JWT-based authentication**, state management using Redux, and robust API endpoints to handle payment processing and cart management efficiently.
+
+<br>
 
 #  Tech Stack
 
