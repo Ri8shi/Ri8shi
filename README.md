@@ -25,7 +25,7 @@ Seeking a software engineering internship where I can contribute to production-l
 <br>
 
 #### **Full-Stack Engineering Intern (MERN)** | AICTE • Webstack Academy
-*June 2026 – Present*
+*June 2026 – July 2026*
 
 * Architecting a full-stack **Food Ordering Platform** using the MERN stack (**MongoDB, Express.js, React, Node.js**) featuring a responsive UI and real-time order tracking capabilities.
 * Integrating AI-driven product recommendations into the backend via Vector Search in MongoDB Atlas to deliver personalized food suggestions based on user search history and preferences.
