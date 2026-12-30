@@ -1,36 +1,53 @@
-## Rishi Nagde 
-
-I am a second-year Computer Science student focused on full-stack web development and AI-native applications. I specialize in building practical software solutions using Python, React, and modern APIs, while continuously strengthening my core foundation in advanced data structures and algorithms.
-
-**Technical Focus & Current Work**
-* **Application Development:** Engineering functional, full-stack web applications, including projects like a Resume Screening Bias Auditor (React, Vite, Gemini API) and EcoQuest, a gamified task manager. 
-* **Algorithmic Proficiency:** Actively expanding my problem-solving capabilities by studying complex data structures, dynamic programming, and sorting algorithms through continuous practice.
-* **System Architecture:** Exploring backend frameworks, API integrations, and scalable database management.
-
-**Objective :**
-Seeking a software engineering internship where I can contribute to production-level codebases, collaborate with experienced engineering teams, and further refine my technical stack in a professional environment.
-
-
----
-
-##  Experience
-
-#### **AI Engineering Intern** | AICTE • Edunet Foundation • IBM SkillsBuild
-*May 2026 – June 2026*
-
-* Developed **[AnalogyAI](https://github.com/Ri8shi/AnalogyAI)**, an AI-powered educational platform engineered to generate contextual analogies for complex concepts, improving user comprehension through intuitive real-world comparisons.
-* Integrated an interactive web interface using **Streamlit** and a **Python** backend to ensure seamless, real-time user interactions.
-* Implemented a session-based **client-side API authentication** mechanism, allowing users to securely input their own Gemini API keys for decentralized usage.
-* Engineered optimized prompt structures for the **Gemini API**, minimizing token consumption per request while maximizing the accuracy and contextual relevance of the generated output.
-<br>
-
-#### **Full-Stack Engineering Intern (MERN)** | AICTE • Webstack Academy
-*June 2026 – July 2026*
-
-* Architecting a full-stack **Food Ordering Platform** using the MERN stack (**MongoDB, Express.js, React, Node.js**) featuring a responsive UI and real-time order tracking capabilities.
-* Integrating AI-driven product recommendations into the backend via Vector Search in MongoDB Atlas to deliver personalized food suggestions based on user search history and preferences.
-* Implementing secure **JWT-based authentication**, state management using Redux, and robust API endpoints to handle payment processing and cart management efficiently.
-
+<p>
+  <a href="https://github.com/ri8shi">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=ri8shi&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F200723340%3Fu%3D1cde8bcd1ab8958a6f799e7e82b87a80403be380%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=ri8shi&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F200723340%3Fu%3D1cde8bcd1ab8958a6f799e7e82b87a80403be380%26v%3D4&amp;mode=light" alt="ri8shi — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
+ 
+<p>
+  <a href="https://github.com/ri8shi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=ri8shi&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=ri8shi&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@ri8shi" height="32"></picture></a>
+  <a href="https://github.com/Ri8shi/AnalogyAI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=ri8shi&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=AnalogyAI&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=ri8shi&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=AnalogyAI&amp;mode=light" alt="AnalogyAI" height="32"></picture></a>
+  <a href="https://github.com/ri8shi?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=ri8shi&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=ri8shi&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
+ 
+## About me
+ 
+I’m a third-year Computer Science student who builds full-stack web and AI-native applications with Python, React and modern APIs. Alongside building, I’m strengthening my foundation in data structures and algorithms.
+ 
+**Featured Work**
+ 
+* **[AnalogyAI](https://github.com/Ri8shi/AnalogyAI):** Explains complex concepts through AI-generated analogies. Built with Python, Streamlit and the Gemini API. [Live app](https://anlogy-ai.streamlit.app/)
+* **[Career Compass AI](https://github.com/Ri8shi/Career-Compass-AI):** A career guidance platform offering skill-gap analysis, learning roadmaps and ATS optimization. Built with Node.js, Express, SQLite and Llama 3.3 on Groq.
+ 
+**Currently Sharpening**
+ 
+* **Problem Solving:** Practising data structures, dynamic programming and sorting algorithms.
+* **Backend and Architecture:** Exploring backend frameworks, API integrations and scalable database management.
+ 
+**Objective**
+ 
+I’m seeking a software engineering internship where I can contribute to production code, learn from experienced engineers and grow my technical skills.
+ 
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=ri8shi&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=ri8shi&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
+ 
+<p>
+  <a href="https://github.com/Ri8shi/AnalogyAI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=ri8shi&amp;skin=blueprint-cad&amp;i=0&amp;r=AnalogyAI&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=ri8shi&amp;skin=blueprint-cad&amp;i=0&amp;r=AnalogyAI&amp;mode=light" alt="AnalogyAI" width="49%"></picture></a>&nbsp;<a href="https://github.com/Ri8shi/Career-Compass-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=ri8shi&amp;skin=blueprint-cad&amp;i=1&amp;r=Career-Compass-AI&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=ri8shi&amp;skin=blueprint-cad&amp;i=1&amp;r=Career-Compass-AI&amp;mode=light" alt="Career-Compass-AI" width="49%"></picture></a>
+</p>
+ 
+<p>
+  <a href="https://github.com/Ri8shi/foodorderingapp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=ri8shi&amp;skin=blueprint-cad&amp;i=2&amp;r=foodorderingapp&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=ri8shi&amp;skin=blueprint-cad&amp;i=2&amp;r=foodorderingapp&amp;mode=light" alt="foodorderingapp" width="49%"></picture></a>&nbsp;<a href="https://github.com/Ri8shi/portfolio_rishi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=ri8shi&amp;skin=blueprint-cad&amp;i=3&amp;r=portfolio_rishi&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=ri8shi&amp;skin=blueprint-cad&amp;i=3&amp;r=portfolio_rishi&amp;mode=light" alt="portfolio_rishi" width="49%"></picture></a>
+</p>
+ 
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=ri8shi&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=ri8shi&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
+ 
+<p>
+  <a href="https://github.com/ri8shi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=ri8shi&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=ri8shi&amp;skin=blueprint-cad&amp;mode=light" alt="ri8shi's contribution space shooter" width="100%"></picture></a>
+</p>
+ 
 <br>
 
 #  Tech Stack
@@ -70,10 +87,8 @@ Seeking a software engineering internship where I can contribute to production-l
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white)
 ---
 
-## GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Ri8shi&theme=dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Ri8shi&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ri8shi&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+<br/>
+
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Ri8shi&label=Profile%20views&color=0e75b6&style=flat" alt="Ri8shi" /> </p>
 
